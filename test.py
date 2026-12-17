@@ -1,4 +1,8 @@
-"""Unlabeled image or directory inference, restoring the original image size."""
+"""Predict fog masks for one image or a directory of unlabeled images.
+
+Use a centered weather score, a filename-keyed score table, or visual-only
+mode. Saved masks use class IDs 0 and 1 at the original image dimensions.
+"""
 import csv
 import math
 from pathlib import Path
