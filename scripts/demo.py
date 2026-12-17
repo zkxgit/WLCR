@@ -1,4 +1,8 @@
-"""Offline CPU example using generated features. No external weights required."""
+"""Run both training stages and validation on synthetic RGB caches using the CPU.
+
+The demo generates its inputs in the supplied output directory. It requires
+no trained weights and writes separate visual, weather, and validation folders.
+"""
 import csv
 import os
 from pathlib import Path
