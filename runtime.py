@@ -1,4 +1,8 @@
-"""Shared CLI, local checkpoint loading and batch forwarding."""
+"""Share local model construction, checkpoint loading, and batch forwarding.
+
+Image mode loads a local two-class SegFormer backbone. Cache mode passes
+precomputed RGB logits and features directly to the candidate retention head.
+"""
 import argparse
 from pathlib import Path
 
