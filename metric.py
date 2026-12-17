@@ -1,4 +1,8 @@
-"""Fog pixel metrics and image-level alarms in the valid region."""
+"""Aggregate fog pixel counts and image-level alarms over valid pixels.
+
+On negative images, count alarms at one or more predicted fog pixels and at
+area shares of 0.1%, 0.5%, 1%, 2%, and 5%.
+"""
 def counts(name, pred, label):
     valid = label != 255
     fog = label == 1
