@@ -1,4 +1,8 @@
-"""Image-mask manifests and precomputed out-of-fold RGB caches."""
+"""Load aligned image-mask pairs or manifest-indexed out-of-fold RGB caches.
+
+Both paths return binary labels with 255 reserved for ignored pixels. Weather
+scores join by image ID, and invalid observations receive a zero score.
+"""
 import csv
 import math
 from pathlib import Path
