@@ -1,0 +1,5 @@
+image_id,split,image_path,mask_path,score_centered_logit,valid
+001.jpg,train,images/001.jpg,masks/001.png,0.74,1
+002.jpg,train,images/002.jpg,masks/002.png,-0.51,1
+003.jpg,val,images/003.jpg,masks/003.png,0,0
+004.jpg,val,images/004.jpg,masks/004.png,0.36,1

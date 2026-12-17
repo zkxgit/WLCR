@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+runs/
+weights/
+*.pt
+*.npy
+*.safetensors
+*.bin
+*.zip
