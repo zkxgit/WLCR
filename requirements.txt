@@ -1,3 +1,4 @@
+# Install a CUDA-compatible PyTorch build first when using an NVIDIA GPU.
 torch>=2.3,<3
 transformers>=4.40.2,<5
 numpy>=1.24,<2
