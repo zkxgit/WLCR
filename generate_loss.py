@@ -1,4 +1,8 @@
-"""候选内的保留交叉熵与两项单向保护损失。"""
+"""Compute candidate BCE and protect correct visual decisions during weather training.
+
+The additional terms penalize increases in loss for fog and background pixels
+that the visual stage already classified correctly inside the candidate mask.
+"""
 from torch.nn import functional as F
 
 
