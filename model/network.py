@@ -1,4 +1,8 @@
-"""冻结的 SegFormer-B0 与候选保留头。"""
+"""Combine a frozen SegFormer-B0 with the two-level Haar candidate retention head.
+
+The backbone produces fog logits and stays in evaluation mode during both
+training stages. The head adjusts logits inside the original fog candidates.
+"""
 import torch
 from torch import nn
 from torch.nn import functional as F
