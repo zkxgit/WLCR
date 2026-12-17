@@ -1,6 +1,7 @@
 __pycache__/
 *.py[cod]
 .venv/
+# Local datasets, outputs, and model weights
 data/
 runs/
 weights/
