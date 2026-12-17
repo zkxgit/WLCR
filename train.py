@@ -1,4 +1,8 @@
-"""Train one of the two stages; resume at an epoch checkpoint."""
+"""Train the visual stage or the weather response stage of the retention head.
+
+Use the visual checkpoint to initialize weather training. Use the matching
+training configuration and a new output directory to resume from a checkpoint.
+"""
 import json
 from pathlib import Path
 
