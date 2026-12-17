@@ -1,4 +1,8 @@
-"""Evaluate labeled manifests or frozen out-of-fold cache inputs."""
+"""Evaluate image-mask pairs or cached logits on a labeled split or subset.
+
+Use visual-only mode to close the weather branch with the same trained head.
+Save aggregate fog metrics and valid-area alarm counts with per-image records.
+"""
 import csv
 import json
 from pathlib import Path
