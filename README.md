@@ -131,6 +131,8 @@ python test.py --input data/images --backbone weights/rgb --checkpoint runs/imag
 
 ## Architecture
 
+从 `scripts/demo.py` 运行合成样例，通过 `scripts/pipeline.py` 串联两阶段训练和验证。单独调整训练参数时使用 `train.py`，带标签的评估使用 `validate.py`，无标签图片推理使用 `test.py`。
+
 | 文件 | 作用 |
 | --- | --- |
 | [model/network.py](model/network.py) | 冻结 SegFormer-B0 与组合网络 |
